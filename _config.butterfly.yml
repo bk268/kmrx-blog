@@ -47,9 +47,9 @@ nav:
 # 4. 页面背景
 # ===================================
 background:
-  enable: true
+  enable: false     # 深色玻璃拟态风格用纯深色+CSS光斑，关闭背景图
   # 纯色背景
-  # color: '#f5f5f5'
+  # color: '#020617'
   # 图片背景
   url: /img/bg.jpg
   blur: 0
@@ -85,7 +85,7 @@ footer:
 # 7. 特效开关
 # ===================================
 click_heart:
-  enable: true
+  enable: false
   mobile: false
 cursor_effect:
   enable: false
@@ -98,7 +98,7 @@ rightside_scroll: true
 # ===================================
 inject:
   head:
-    - <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    # 深色玻璃拟态风格使用系统字体栈，移除 Google Fonts 外部请求（提升国内首屏速度）
     - <link rel="stylesheet" href="/css/custom.css">
 
 # ===================================
@@ -116,12 +116,12 @@ social:
   Rss: /atom.xml || fas fa-rss || Rss
 
 # ===================================
-# 动态特效（方案 A）
+# 动态特效（深色玻璃拟态风格下关闭粒子/烟花，保持干净氛围）
 # ===================================
 # 粒子背景
 canvas_nest:
-  enable: true
-  color: '187,134,252'      # 紫调，契合整体配色
+  enable: false
+  color: '187,134,252'
   opacity: 0.5
   zIndex: -1
   count: 99
@@ -129,18 +129,18 @@ canvas_nest:
 
 # 点击烟花特效
 fireworks:
-  enable: true
+  enable: false
   zIndex: 9999
   mobile: true
 
-# 深色模式
-darkmode: true
+# 深色模式（站点已固定为深色，关闭主题切换）
+darkmode: false
 
 # 页面预加载动画
 preloader:
-  enable: true
+  enable: false
   type: pace
-  pace_color: 1e90ff
+  pace_color: 0ea5e9
 
 # ===================================
 # 本地搜索（方案 B）
