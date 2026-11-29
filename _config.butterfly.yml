@@ -16,16 +16,16 @@ menu:
 # 1. 网站标识
 # ===================================
 # 网站图标（浏览器标签页）
-favicon: /img/logo.jpg
+favicon: /img/logo.svg
 # 作者头像（侧边栏）
 avatar:
-  img: /img/avatar.jpg
+  img: /img/avatar.svg
   effect: true
 
 # ===================================
 # 2. 首页顶部大图（Banner）
 # ===================================
-index_img: /img/banner.jpg
+index_img: /img/banner.svg
 subtitle:
   enable: true
   effect: true
@@ -39,7 +39,7 @@ subtitle:
 # 3. 导航栏美化
 # ===================================
 nav:
-  logo: /img/logo.jpg
+  logo: /img/logo.svg
   display_title: true
   fixed: true
 
@@ -51,7 +51,7 @@ background:
   # 纯色背景
   # color: '#020617'
   # 图片背景
-  url: /img/bg.jpg
+  url: /img/bg.svg
   blur: 0
 
 aside:
@@ -60,9 +60,9 @@ aside:
 # ===================================
 # 5. 文章列表样式
 # ===================================
-default_cover: /img/default-cover.jpg
+default_cover: /img/default-cover.svg
 index_post_content:
-  method: 2      # 0=全宽, 1=卡片, 2=迷你
+  method: 1      # 1=卡片模式，复刻 fishmo 封面卡片网格
   length: 500    # 摘要长度
 
 # ===================================
@@ -100,6 +100,9 @@ inject:
   head:
     # 深色玻璃拟态风格使用系统字体栈，移除 Google Fonts 外部请求（提升国内首屏速度）
     - <link rel="stylesheet" href="/css/custom.css">
+  bottom:
+    # 交互脚本：Hero 卡注入、区块标题、入场动画、导航滚动等
+    - <script src="/js/custom.js"></script>
 
 # ===================================
 # 评论系统（已按要求关闭）

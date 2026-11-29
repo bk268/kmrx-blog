@@ -7,7 +7,7 @@ tags:
   - 随笔
 categories:
   - 技术分享
-cover: /img/default-cover.jpg
+cover: /img/default-cover.svg
 description: kmrx-blog 的第一篇正式文章，介绍这个博客的定位和写作计划。
 ---
 
